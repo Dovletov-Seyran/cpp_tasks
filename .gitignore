@@ -1,0 +1,10 @@
+main
+task
+*.out
+*.exe
+
+.vscode/
+
+*.bin
+
+*.log
