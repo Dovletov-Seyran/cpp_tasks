@@ -1,10 +1,12 @@
+.DS_Store
+
+.vscode/
+
 main
 task
 *.out
 *.exe
-
-.vscode/
+*.o
+*.a
 
 *.bin
-
-*.log
